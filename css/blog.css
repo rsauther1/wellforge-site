@@ -1,0 +1,65 @@
+/* Blog-only styles. Existing pages do not load this file. */
+
+.blog-list {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.blog-list li {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.blog-list h2 {
+  margin: 0 0 6px;
+  font-size: 1.2rem;
+}
+
+.blog-list h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.blog-list h2 a:hover {
+  color: var(--tint);
+  text-decoration: underline;
+}
+
+.blog-list time,
+.blog-post .post-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.blog-list p {
+  margin: 8px 0 0;
+  color: #d1d5db;
+}
+
+.blog-post {
+  padding-bottom: 24px;
+}
+
+.blog-post .post-meta {
+  margin: 0 0 24px;
+}
+
+.blog-cta {
+  margin: 28px 0;
+  padding: 8px 0;
+}
+
+.blog-cta .play-badge img {
+  height: 66px;
+  width: auto;
+}
+
+.blog-back {
+  margin-top: 32px;
+}
