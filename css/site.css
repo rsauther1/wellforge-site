@@ -187,7 +187,26 @@ textarea { min-height: 140px; resize: vertical; }
 
 @media (max-width: 840px) {
   .hero, .grid { grid-template-columns: 1fr; }
-  .nav-links .hide-sm { display: none; }
+}
+
+/* Mobile header: row 1 = logo + wordmark (left) and Contact (right);
+   row 2 = Product / Support / Privacy / Terms, all visible. Contact is
+   lifted out of the wrapping link row onto row 1 with absolute positioning. */
+@media (max-width: 600px) {
+  .nav { position: relative; flex-wrap: wrap; row-gap: 10px; }
+  .brand { white-space: nowrap; }
+  .nav-links { flex: 1 0 100%; gap: 8px 18px; }
+  .nav-links .btn-primary {
+    position: absolute;
+    right: 0;
+    top: 14px;
+    white-space: nowrap;
+  }
+}
+/* Very narrow phones (e.g. 320px): tighten link gaps so the four links stay on one row. */
+@media (max-width: 339px) {
+  .nav-links { gap: 8px 12px; }
+  .nav-links a { font-size: 0.9rem; }
 }
 
 /* Google Play badge (official artwork, includes built-in clear space; scale proportionally only) */

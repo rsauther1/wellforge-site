@@ -10,7 +10,7 @@ function injectChrome() {
     header.innerHTML = `
       <div class="wrap nav">
         <a class="brand" href="index.html">
-          <img src="assets/icon.png" alt="WellForge icon" />
+          <img src="assets/logo-72.png" srcset="assets/logo-72.png 72w, assets/logo-144.png 144w" sizes="36px" width="36" height="36" alt="WellForge icon" />
           WellForge
         </a>
         <nav class="nav-links">
