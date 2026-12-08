@@ -9,16 +9,16 @@ function injectChrome() {
   if (header) {
     header.innerHTML = `
       <div class="wrap nav">
-        <a class="brand" href="index.html">
-          <img src="assets/logo-72.png" srcset="assets/logo-72.png 72w, assets/logo-144.png 144w" sizes="36px" width="36" height="36" alt="WellForge icon" />
+        <a class="brand" href="/">
+          <img src="/assets/logo-72.png" srcset="/assets/logo-72.png 72w, /assets/logo-144.png 144w" sizes="36px" width="36" height="36" alt="WellForge icon" />
           WellForge
         </a>
         <nav class="nav-links">
-          <a class="${page === 'home' ? 'active' : 'hide-sm'}" href="index.html">Product</a>
-          <a class="${page === 'support' ? 'active' : ''}" href="support.html">Support</a>
-          <a class="${page === 'privacy' ? 'active' : 'hide-sm'}" href="privacy.html">Privacy</a>
-          <a class="${page === 'terms' ? 'active' : 'hide-sm'}" href="terms.html">Terms</a>
-          <a class="btn btn-primary" href="support.html">Contact</a>
+          <a class="${page === 'home' ? 'active' : 'hide-sm'}" href="/">Product</a>
+          <a class="${page === 'support' ? 'active' : ''}" href="/support.html">Support</a>
+          <a class="${page === 'privacy' ? 'active' : 'hide-sm'}" href="/privacy.html">Privacy</a>
+          <a class="${page === 'terms' ? 'active' : 'hide-sm'}" href="/terms.html">Terms</a>
+          <a class="btn btn-primary" href="/support.html">Contact</a>
         </nav>
       </div>`;
   }
@@ -32,9 +32,9 @@ function injectChrome() {
           </div>
           <div>
             <a href="mailto:${SUPPORT_PUBLIC}">${SUPPORT_PUBLIC}</a><br />
-            <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="/blog/">Blog</a>
+            <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/support.html">Support</a> · <a href="/blog/">Blog</a>
           </div>
-          <div><a class="play-badge play-badge-footer" href="https://play.google.com/store/apps/details?id=com.wellforge.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dfooter" rel="noopener"><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" /></a></div>
+          <div><a class="play-badge play-badge-footer" href="https://play.google.com/store/apps/details?id=com.wellforge.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dfooter" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" /></a></div>
         </div>
         <p class="muted">Not medical advice. Consult your physician before changing diet or exercise.</p>
         <p class="muted trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
