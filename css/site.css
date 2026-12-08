@@ -193,7 +193,7 @@ textarea { min-height: 140px; resize: vertical; }
    row 2 = Product / Support / Privacy / Terms, all visible. Contact is
    lifted out of the wrapping link row onto row 1 with absolute positioning. */
 @media (max-width: 600px) {
-  .nav { position: relative; flex-wrap: wrap; row-gap: 10px; }
+  .nav { position: relative; flex-wrap: wrap; row-gap: 16px; }
   .brand { white-space: nowrap; }
   .nav-links { flex: 1 0 100%; gap: 8px 18px; }
   .nav-links .btn-primary {
